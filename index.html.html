@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indra Devi S | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 20px 0;
+  z-index: 1000;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #818cf8;
+}
+
+/* SECTIONS */
+section {
+  padding: 120px 0;
+}
+
+.section-content {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 58px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+p {
+  font-size: 19px;
+  line-height: 1.8;
+  color: #d1d5db;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 15px 38px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 12px;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #6366f1;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #4f46e5;
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  border: 2px solid #6366f1;
+  color: #6366f1;
+}
+
+.btn-outline:hover {
+  background: #6366f1;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* CARDS */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px);
+  padding: 40px;
+  border-radius: 22px;
+  width: 370px;
+  text-align: left;
+  transition: 0.4s;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #818cf8;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.role-java {
+  color: #34d399;
+}
+
+.role-fullstack {
+  color: #f472b6;
+}
+
+/* ACHIEVEMENTS */
+ul {
+  font-size: 20px;
+  line-height: 2;
+  list-style: none;
+}
+
+ul li {
+  margin-bottom: 12px;
+}
+
+/* CONTACT */
+.contact-card {
+  max-width: 650px;
+  margin: auto;
+}
+
+.contact-card p {
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.contact-card a {
+  color: #818cf8;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: rgba(15, 23, 42, 0.85);
+  font-size: 14px;
+  color: #9ca3af;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container">
+    <h2>Indra Devi S</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievement</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="section-content">
+    <h1>Full Stack Developer</h1>
+    <p>
+      Computer Science Engineering student with strong foundation in Java,
+      Spring Boot and REST APIs. Passionate about building scalable enterprise applications and backend-driven systems.
+    </p>
+
+    <div>
+      <a href="Indra_Devi_Resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-content">
+    <h2>About Me</h2>
+    <p>
+      Pursuing B.E Computer Science Engineering with CGPA 9.07.
+      Skilled in Java, Spring Boot, REST APIs and MySQL.
+      Focused on building scalable enterprise backend systems.
+    </p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-content">
+    <h2>Experience</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3 class="role-java">Java Developer Intern</h3>
+        <p><strong>Elewayte, Bangalore</strong></p>
+        <p>Developed Smart Appointment & Queue Management System using Java and MySQL.</p>
+      </div>
+
+      <div class="card">
+        <h3 class="role-fullstack">Full Stack Intern</h3>
+        <p><strong>NLC India Limited</strong></p>
+        <p>Built hospital management web portal with authentication workflow system.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-content">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Smart India Hackathon Participant</li>
+      <li>Paper Presentation – SRM Institute of Science and Technology</li>
+      <li>IEEE Student Member</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-content">
+    <h2>Contact</h2>
+
+    <div class="card contact-card">
+      <p><strong>Mobile:</strong> +91 9080459698</p>
+      <p><strong>Email:</strong> indhusomu5400@gmail.com</p>
+      <p><strong>LinkedIn:</strong><br>
+        <a href="https://www.linkedin.com/in/indra-devi-s-5b14a9293" target="_blank">
+          https://www.linkedin.com/in/indra-devi-s-5b14a9293
+        </a>
+      </p>
+      <p><strong>GitHub:</strong><br>
+        <a href="https://github.com/INDRADEVI-S" target="_blank">
+          https://github.com/INDRADEVI-S
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Indra Devi S | Portfolio
+</footer>
+
+</body>
+</html>
